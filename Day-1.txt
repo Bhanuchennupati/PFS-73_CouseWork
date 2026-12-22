@@ -1,0 +1,425 @@
+1. Introduction to Python
+1.1 What is Python?
+Interview answer:
+
+Python is a high-level, interpreted, general-purpose programming language. It is easy to learn and understand because it has simple and readable syntax.
+
+Python is widely used in web development, data science, artificial intelligence, machine learning, automation, and software development.
+
+It was created by Guido van Rossum and first released in 1991.
+1.2 Who developed Python?
+- Developer: Guido van Rossum.
+- First released: 1991.
+- Programming language: Python.
+- Latest major version family: Python 3.
+- Official website: python.org.
+1.3 Why is Python called a high-level language?
+A high-level language is a programming language that is closer to human language than machine language.
+
+For example:
+
+Python:
+a = 10b = 20print(a + b)
+
+
+Output:
+30
+
+
+We don't need to manually manage low-level memory operations to perform this addition.
+1.4 Is Python interpreted or compiled?
+Python is commonly called an interpreted language.
+
+However, CPython (the standard implementation) first compiles Python source code into bytecode, which is then executed by the Python Virtual Machine (PVM).
+
+Execution flow:
+Python Source Code
+
+example.py
+
+Python Compiler
+
+Converts source code into bytecode
+
+Bytecode
+
+Python Virtual Machine (PVM)
+
+Output
+
+2. Why should we choose Python over other high-level languages?
+This is a very important interview question.
+Interview answer
+We choose Python because it has simple syntax, is easy to learn, requires fewer lines of code, and provides a large number of built-in libraries and frameworks.
+
+It supports multiple programming paradigms and is widely used in modern technologies such as AI, machine learning, data science, automation, and web development.
+Comparison with other programming languages
+Feature	Python	Java	C++
+Syntax	Simple	Moderate	Complex
+Execution	Usually via interpreter/VM	JVM	Native compiled
+Typing	Dynamic	Static	Static
+Memory management	Automatic	Automatic (GC)	Manual and automatic options
+Development speed	Fast	Moderate	Moderate
+Performance	Generally slower	Generally faster	Generally faster
+Why Python is popular
+1. Easy to learn and understand.
+2. Less code compared to many other languages.
+3. Large community support.
+4. Huge collection of libraries.
+5. Supports AI and machine learning.
+6. Useful for automation.
+7. Cross-platform compatibility.
+8. Open-source and free.
+Important interview point: Python is not necessarily better than Java or C++. Each language has its own strengths. Python is often preferred for rapid development, automation, data science, and AI, whereas Java and C++ can be better suited to certain performance-intensive applications.
+3. Important Features of Python
+Learn these features with their meanings.
+Feature	Explanation
+Simple	Easy syntax and readability
+High-level	Hides many low-level operations
+Interpreted	Executes through an interpreter-based runtime
+Dynamically typed	Variable types need not be declared explicitly
+Object-oriented	Supports classes and objects
+Portable	Runs on different operating systems
+Open-source	Freely available
+Extensible	Can integrate with languages like C and C++
+Large libraries	Provides many built-in and external modules
+Automatic memory management	Handles memory allocation and garbage collection
+3.1 Dynamically typed language
+In Python, we don't need to declare the data type of a variable explicitly.
+
+Example:
+a = 10print(type(a))a = "Hello"print(type(a))
+
+
+Output:
+<class 'int'>
+<class 'str'>
+
+
+Here, the same variable is assigned an integer first and a string later.
+3.2 Object-oriented programming
+Python supports object-oriented programming concepts such as:
+- Class
+- Object
+- Inheritance
+- Polymorphism
+- Encapsulation
+- Abstraction
+Example:
+class Student:    def display(self):        print("Hello Student")s1 = Student()s1.display()
+
+
+Output:
+Hello Student
+
+
+3.3 Platform independent / portable
+Python programs can run on Windows, Linux, and macOS, provided the appropriate Python environment and dependencies are available.
+3.4 Open-source
+Python is free to download, use, modify, and distribute under its open-source license.
+
+
+4. What is the difference between a module, package and library?
+This is a frequently asked interview question.
+4.1 Module
+A module is a single Python file (.py) that contains reusable code such as functions, variables, and classes.
+
+Example:
+
+Suppose we create a file called calculator.py.
+def add(a, b):    return a + bdef sub(a, b):    return a - b
+
+
+This file is a module.
+4.2 Package
+A package is a collection of related Python modules organized in a directory.
+
+Example:
+mypackage/
+    __init__.py
+    calculator.py
+    operations.py
+
+
+Here, mypackage is a package.
+4.3 Library
+A library is a collection of reusable code that helps developers perform specific tasks without writing everything from scratch.
+
+Examples:
+- NumPy – Numerical calculations.
+- Pandas – Data analysis.
+- Matplotlib – Data visualization.
+- Requests – HTTP requests.
+Interview comparison
+Module	Package	Library
+Single Python file	Collection of modules	Collection of reusable code
+Contains functions and classes	Organizes related modules	Provides functionality
+calculator.py	mypackage	NumPy
+Interview answer: A module is a single Python file, a package is a collection of related modules, and a library is a collection of reusable code that helps perform specific tasks.
+5. What is the import statement in Python?
+The import statement is used to include another module in our Python program so that we can access its functions, variables, and classes.
+
+Instead of writing the same code repeatedly, we can import existing modules and reuse their functionality.
+5.1 Importing a complete module
+import mathprint(math.sqrt(25))print(math.factorial(5))
+
+
+Output:
+5.0
+120
+
+
+Explanation:
+- import math imports the math module.
+- math.sqrt() calculates the square root.
+- math.factorial() calculates the factorial.
+5.2 Importing a specific function
+from math import sqrtprint(sqrt(25))
+
+
+Output:
+5.0
+
+
+Here, we import only the sqrt() function from the math module.
+5.3 Importing multiple functions
+from math import sqrt, factorialprint(sqrt(36))print(factorial(5))
+
+
+5.4 Importing with an alias
+An alias means giving another name to a module.
+import math as mprint(m.sqrt(64))
+
+
+Output:
+8.0
+
+
+Here, m is the alternative name for the math module.
+5.5 Importing everything
+from math import *print(sqrt(25))print(factorial(5))
+
+
+This imports public names from the module into the current namespace.
+
+Interview tip: Avoid from module import * in professional code because it can create naming conflicts and make code harder to understand.
+Types of imports – Quick revision
+Syntax	Purpose
+import math	Imports the complete module
+from math import sqrt	Imports a specific function
+from math import sqrt, factorial	Imports multiple functions
+import math as m	Imports with an alias
+from math import *	Imports public names
+5.6 What are built-in modules in Python?
+Built-in or standard-library modules are modules provided with Python that we can use without installing separate third-party packages.
+
+Important examples:
+Module	Purpose
+math	Mathematical operations
+random	Generates random values
+datetime	Works with dates and times
+os	Interacts with the operating system
+sys	Provides access to interpreter-related functionality
+json	Handles JSON data
+re	Regular expressions
+collections	Specialized data structures
+Example:
+import randomprint(random.randint(1, 10))
+
+
+This generates a random integer between 1 and 10, inclusive.
+6. What is PIP in Python?
+PIP is the package installer commonly used to install and manage external Python packages.
+
+For example, if we want to use NumPy, we can install it using:
+pip install numpy
+
+
+Other useful commands:
+pip list
+
+
+Displays installed packages.
+pip uninstall numpy
+
+
+Uninstalls a package.
+pip show numpy
+
+
+Displays information about a package.
+
+Interview answer: PIP is a package management tool used to install, update, and uninstall external Python packages.
+7. What is the difference between Python 2 and Python 3?
+Python 2 and Python 3 are two major versions of Python.
+Python 2	Python 3
+Released in 2000	Released in 2008
+No longer supported	Actively maintained
+"print ""Hello"""	"print(""Hello"")"
+Strings are ASCII by default	Strings are Unicode by default
+Division behaviour differs	/ performs true division
+Interview answer: Python 3 is the modern version of Python. Python 2 reached its official end of life in January 2020, so Python 3 is used for current development.
+8. What is indentation in Python?
+Indentation refers to the spaces at the beginning of a code line.
+
+Python uses indentation to define blocks of code instead of using curly braces like Java.
+
+Example:
+if 10 > 5:    print("10 is greater")
+
+
+Here, the spaces before print() indicate that it belongs to the if block.
+
+Incorrect indentation can result in an IndentationError.
+
+Interview answer: Indentation is the spacing at the beginning of a line that Python uses to define blocks of code. Usually, four spaces are recommended.
+9. What are comments in Python?
+Comments are statements written in the program for explanation. They are ignored during normal execution.
+Single-line comment
+# This is a commentprint("Hello")
+
+
+Multi-line explanation
+Python does not have a dedicated multiline-comment symbol. We commonly use multiple # lines.
+# This program# displays a messageprint("Hello Python")
+
+
+Triple-quoted strings are also used for documentation strings (docstrings).
+10. What is the difference between syntax error and runtime error?
+Syntax error	Runtime error
+Occurs due to incorrect syntax	Occurs during program execution
+Program cannot be parsed correctly	Program starts but encounters an error
+Example: missing colon	Example: dividing by zero
+Example of syntax error:
+if 10 > 5    print("Hello")
+
+
+Example of runtime error:
+a = 10b = 0print(a / b)
+
+
+This causes a ZeroDivisionError.
+11. What is the difference between statically typed and dynamically typed languages?
+Statically typed: Variable types are checked and declared or inferred under the language's static type system.
+
+Example – Java:
+int age = 22;
+
+
+Dynamically typed: Variable types are determined at runtime.
+
+Example – Python:
+age = 22age = "Twenty Two"
+
+
+Python allows this because it is dynamically typed.
+12. What is memory management in Python?
+Memory management means allocating and freeing memory when objects are created and no longer needed.
+
+Python manages memory automatically through:
+1. Memory allocation.
+2. Reference counting in CPython.
+3. Garbage collection to help remove unreachable objects, including certain reference cycles.
+Interview answer: Python provides automatic memory management. It uses reference counting and garbage collection to manage memory and clean up objects that are no longer needed.
+13. What is the difference between local and global variables?
+Local variable
+A variable created inside a function is normally local to that function.
+def display():    name = "Bhanu"    print(name)display()
+
+
+Global variable
+A variable defined outside functions is global at the module level.
+name = "Bhanu"def display():    print(name)display()
+
+
+The global keyword is used when we need to reassign a module-level global variable inside a function.
+14. What is the difference between return and print()?
+print()	return
+Displays output	Sends a value back to the caller
+Used for displaying information	Used to provide a function result
+Does not return the displayed value	Can return a value
+Example:
+def add(a, b):    print(a + b)def multiply(a, b):    return a * badd(10, 20)result = multiply(10, 20)print(result)
+
+
+Output:
+30
+200
+
+
+15. Additional frequently asked Python interview questions
+These are worth preparing after the above topics.
+No.	Interview question	Key point to remember
+1	What is PVM?	Python Virtual Machine
+2	What is bytecode?	Intermediate instructions generated from Python source code
+3	What is None?	Represents the absence of a value
+4	What is type conversion?	Converting one data type into another
+5	What is slicing?	Extracting a portion of a sequence
+6	What is list comprehension?	Short syntax for creating lists
+7	What is a lambda function?	Anonymous function
+8	What is recursion?	A function calling itself
+9	What is exception handling?	Handling errors during execution
+10	What is inheritance?	One class acquiring functionality from another
+11	What is polymorphism?	Same interface, different behaviours
+12	What is encapsulation?	Bundling data and methods together
+13	What is abstraction?	Hiding implementation details
+14	What is a decorator?	Modifies or extends a function's behaviour
+15	What is a generator?	Produces values lazily using yield
+16	What is an iterator?	An object that produces values one at a time
+17	What is self?	Reference to the current instance
+18	What is __init__()?	Object initialization method
+19	What is a virtual environment?	Isolated environment for project dependencies
+20	What is __name__?	Special variable identifying the module's execution context
+16. What should you prioritise for fresher interviews?
+I recommend preparing in this order. Don't spend equal time on every topic.
+Python interview preparation priority
+Level 1 – Must know
+Highest priority
+
+- Introduction and features
+- Data types and variables
+- Operators
+- Conditional statements
+- Loops
+- Functions
+- Lists, tuples, sets and dictionaries
+- Strings
+- Import statements and modules
+
+Level 2 – Important
+High priority
+
+- OOP concepts
+- Exception handling
+- File handling
+- Local and global variables
+- Mutable and immutable objects
+- List comprehension
+- Lambda functions
+- Memory management
+
+Level 3 – Additional knowledge
+Next level
+
+- Decorators
+- Generators
+- Iterators
+- Virtual environments
+- Multithreading
+- Multiprocessing
+- Python GIL
+
+
+17. How to answer Python questions in interviews
+Follow this simple structure:
+1. Definition: Explain what the concept is.
+2. Purpose: Explain why it is used.
+3. Example: Give a small practical example.
+4. Difference: If applicable, compare it with a related concept.
+For example, if the interviewer asks, "What is a list in Python?"
+
+Instead of simply saying it is a collection, answer:
+
+"A list is a built-in data structure in Python used to store multiple elements in a single variable. It is ordered, mutable, and allows duplicate values. We create a list using square brackets. For example, numbers = [10, 20, 30]. We can add, remove, or modify elements in a list."
+
+This sounds much more confident and demonstrates understanding.
