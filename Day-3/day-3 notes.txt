@@ -1,0 +1,1153 @@
+PYTHON VARIABLES
+
+## 1. What is a Variable?
+
+**Definition:**
+
+A variable is a name used to store a value in memory. It allows us to store, access and modify data throughout a program.
+
+**Example:**
+```python
+a = 10
+name = "Bhanu"
+age = 22
+
+print(a)
+print(name)
+print(age)
+```
+
+**Output:**
+```text
+10
+Bhanu
+22
+```
+
+Here:
+- `a` is a variable that stores 10.
+- `name` is a variable that stores "Bhanu".
+- `age` is a variable that stores 22.
+
+## 2. How to Declare a Variable?
+
+In Python, we don't need to specify the data type while declaring a variable.
+
+**Syntax:**
+```python
+variable_name = value
+```
+
+**Example:**
+```python
+x = 100
+```
+
+Here:
+- x → Variable name
+- = → Assignment operator
+- 100 → Value
+
+## 3. What Can a Variable Store?
+
+Python variables can store different types of data:
+
+1. Numbers
+2. Text (Strings)
+3. Decimal numbers
+4. Boolean values (True or False)
+5. Multiple values
+6. Collections of data
+7. Empty values
+8. Objects and functions
+
+**Example:**
+```python
+a = 10                  # Integer
+b = 10.5                # Float
+c = "Python"            # String
+d = True                # Boolean
+e = [10, 20, 30]        # List
+f = (10, 20, 30)        # Tuple
+g = {10, 20, 30}        # Set
+h = {"name": "Bhanu"}   # Dictionary
+i = None                # NoneType
+```
+
+## 4. Types of Variables Based on Data Types
+
+Python has 8 commonly discussed built-in data type categories.
+
+### 4.1 Numeric Types
+
+Used to store numerical values.
+
+**A. Integer (int)**
+- Stores whole numbers.
+- Examples: 10, 20, -5, 100.
+
+```python
+a = 10
+b = -20
+print(type(a))
+```
+
+**B. Float (float)**
+- Stores decimal numbers.
+- Examples: 10.5, 20.75, 3.14.
+
+```python
+a = 10.5
+print(type(a))
+```
+
+**C. Complex (complex)**
+- Stores complex numbers.
+- Contains real and imaginary parts.
+- Uses j to represent the imaginary part.
+
+```python
+a = 2 + 3j
+print(type(a))
+```
+
+### 4.2 String (str)
+
+- Used to store text.
+- Strings are enclosed in single or double quotes.
+- Strings are immutable (cannot be modified directly).
+
+```python
+name = "Bhanu"
+city = 'Hyderabad'
+```
+
+### 4.3 Boolean (bool)
+
+- Stores only two values: True or False.
+- Used in conditional statements and logical operations.
+
+```python
+is_pass = True
+is_fail = False
+```
+
+### 4.4 List (list)
+
+- Stores multiple values.
+- Allows duplicate values.
+- Maintains insertion order.
+- Mutable (can be modified).
+- Uses square brackets [].
+
+```python
+numbers = [10, 20, 30, 10]
+```
+
+### 4.5 Tuple (tuple)
+
+- Stores multiple values.
+- Allows duplicate values.
+- Maintains insertion order.
+- Immutable (cannot be modified).
+- Uses parentheses ().
+
+```python
+numbers = (10, 20, 30)
+```
+
+### 4.6 Set (set)
+
+- Stores unique values.
+- Does not allow duplicate values.
+- Does not maintain a guaranteed order.
+- Mutable (can be modified).
+- Uses curly brackets {}.
+
+```python
+numbers = {10, 20, 30}
+```
+
+### 4.7 Dictionary (dict)
+
+- Stores data in key-value pairs.
+- Keys must be unique.
+- Mutable (can be modified).
+- Maintains insertion order.
+- Uses curly brackets {}.
+
+```python
+student = {
+    "name": "Bhanu",
+    "age": 22,
+    "marks": 90
+}
+```
+
+### 4.8 NoneType
+
+- Represents the absence of a value.
+- None is a special Python keyword.
+
+```python
+result = None
+print(type(result))
+```
+
+## 5. Rules for Naming Variables in Python
+
+### Rule 1: Uppercase Letters (A-Z)
+Uppercase letters are allowed.
+
+```python
+NAME = "Bhanu"
+```
+
+### Rule 2: Lowercase Letters (a-z)
+Lowercase letters are allowed.
+
+```python
+name = "Bhanu"
+```
+
+### Rule 3: Underscore (_)
+Underscores are allowed in variable names.
+
+```python
+student_name = "Bhanu"
+```
+
+### Rule 4: Numerical Digits (0-9)
+Numbers are allowed in variable names, but they cannot be used at the beginning.
+
+```python
+student1 = "Bhanu"    # Valid
+1student = "Bhanu"    # Invalid
+```
+
+### Rule 5: Special Characters
+Special characters are not allowed in variable names, except underscore (_).
+
+```python
+student@ = 10    # Invalid
+student# = 20    # Invalid
+student$ = 30    # Invalid
+```
+
+### Rule 6: Keywords
+Python reserved keywords cannot be used as variable names.
+
+```python
+class = 10    # Invalid
+if = 20       # Invalid
+for = 30      # Invalid
+```
+
+### Rule 7: Spaces
+Spaces are not allowed in variable names.
+
+```python
+student name = "Bhanu"    # Invalid
+student_name = "Bhanu"   # Valid
+```
+
+### Rule 8: Case-Sensitive
+Python is a case-sensitive programming language.
+
+It treats uppercase and lowercase letters differently.
+
+```python
+name = "Bhanu"
+Name = "Arun"
+NAME = "Ram"
+
+print(name)
+print(Name)
+print(NAME)
+```
+
+Output:
+```text
+Bhanu
+Arun
+Ram
+```
+
+Here, name, Name and NAME are three different variables.
+
+## 6. Valid and Invalid Variable Names
+
+**Valid variable names:**
+```python
+name = "Bhanu"
+Name = "Arun"
+_age = 22
+student1 = "Ram"
+total_marks = 450
+```
+
+**Invalid variable names:**
+```python
+1name = "Ram"       # Starts with a number
+my name = "Ram"     # Contains spaces
+class = 10          # Python keyword
+student@ = 20       # Special character
+```
+
+## 7. Dynamic Typing in Python
+
+Python is a dynamically typed programming language.
+
+It means we do not need to specify the data type while creating a variable. The type is determined automatically based on the assigned value.
+
+We can also assign a different type of value to the same variable.
+
+**Example:**
+```python
+x = 10
+print(type(x))
+
+x = "Python"
+print(type(x))
+```
+
+**Output:**
+```text
+<class 'int'>
+<class 'str'>
+```
+
+## 8. Types of Variables Based on Scope
+
+### A. Local Variable
+- A variable declared inside a function.
+- Generally accessible only inside that function.
+
+```python
+def display():
+    x = 10
+    print(x)
+
+display()
+```
+
+### B. Global Variable
+- A variable declared outside a function.
+- Can be accessed inside functions.
+
+```python
+x = 100
+
+def display():
+    print(x)
+
+display()
+```
+
+### C. Nonlocal Variable
+- Used inside a nested function.
+- Refers to a variable in the nearest enclosing function scope.
+
+```python
+def outer():
+    x = 10
+
+    def inner():
+        nonlocal x
+        x = 20
+
+    inner()
+    print(x)
+
+outer()
+```
+
+Output:
+```text
+20
+```
+
+## 9. Important Interview Questions
+
+1. What is a variable in Python?
+2. How do you declare a variable in Python?
+3. Do we need to specify the data type while declaring a variable?
+4. What can a variable store in Python?
+5. What are the built-in data types in Python?
+6. What is dynamic typing?
+7. What are the rules for naming variables?
+8. Is Python case-sensitive?
+9. Can a variable name start with a number?
+10. Can we use Python keywords as variable names?
+11. What is the difference between local and global variables?
+12. What is a nonlocal variable?
+13. What is the difference between mutable and immutable data types?
+14. How can we check the data type of a variable?
+
+## 10. Important Points to Remember
+
+- A variable is a name used to store a value.
+- Python does not require explicit data type declaration.
+- Python is dynamically typed.
+- Python is case-sensitive.
+- Variable names can contain letters, digits and underscores.
+- Variable names cannot start with digits.
+- Keywords cannot be used as variable names.
+- Spaces and special characters are not allowed in variable names, except underscore.
+- Use type() to identify the data type of a variable.
+- Use id() to check an object's identity.
+
+
+
+
+Operator
+
+What is an Operator in Python?
+Definition (Interview Answer):
+
+An operator is a special symbol or keyword used to perform operations on variables and values (operands).
+
+Operators are used to perform mathematical calculations, compare values, assign values, check conditions and perform logical operations.
+
+Example:
+a = 10
+b = 20
+
+c = a + b
+
+print(c)
+
+
+Output:
+30
+
+
+Explanation:
+- a and b are operands.
+- + is an operator.
+- a + b is an expression.
+- 30 is the result.
+2. What are Operands?
+Operands are the values or variables on which operators perform operations.
+
+Example:
+a = 10
+b = 5
+
+result = a + b
+
+
+Here:
+- a = Operand
+- b = Operand
+- + = Operator
+3. How Many Types of Operators Are There in Python?
+Python has 7 main categories of operators.
+1. Arithmetic Operators
+2. Assignment Operators
+3. Comparison (Relational) Operators
+4. Logical Operators
+5. Bitwise Operators
+6. Membership Operators
+7. Identity Operators
+4. Arithmetic Operators
+Arithmetic operators are used to perform mathematical calculations such as addition, subtraction, multiplication and division.
+
+Python has 7 commonly used arithmetic operators.
+Operator	Name	Description
++	Addition	Adds two values
+-	Subtraction	Subtracts one value from another
+*	Multiplication	Multiplies two values
+/	Division	Divides and returns a float
+%	Modulus	Returns the remainder
+//	Floor Division	Returns the quotient rounded down
+**	Exponentiation	Calculates power
+4.1 Addition (+)
+Used to add two numbers.
+a = 10
+b = 5
+
+print(a + b)
+
+
+Output:
+15
+
+
+4.2 Subtraction (-)
+Used to subtract one number from another.
+a = 10
+b = 5
+
+print(a - b)
+
+
+Output:
+5
+
+
+4.3 Multiplication (*)
+Used to multiply two numbers.
+a = 10
+b = 5
+
+print(a * b)
+
+
+Output:
+50
+
+
+4.4 Division (/)
+Used to divide one number by another. It returns a floating-point result.
+a = 10
+b = 3
+
+print(a / b)
+
+
+Output:
+3.3333333333333335
+
+
+Important: Division by zero raises a ZeroDivisionError.
+4.5 Modulus (%)
+Returns the remainder after division.
+a = 10
+b = 3
+
+print(a % b)
+
+
+Output:
+1
+
+
+Explanation:
+
+10 / 3 = 3 remainder 1.
+
+Interview use: Checking whether a number is even or odd.
+num = 10
+
+if num % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+
+
+4.6 Floor Division (//)
+Returns the quotient rounded down to the nearest integer value.
+a = 10
+b = 3
+
+print(a // b)
+
+
+Output:
+3
+
+
+Important difference:
+print(10 / 3)    # 3.3333333333333335
+print(10 // 3)   # 3
+print(-10 // 3)  # -4
+
+
+Floor division rounds towards negative infinity, not simply towards zero.
+4.7 Exponentiation (**)
+Used to calculate the power of a number.
+a = 2
+b = 3
+
+print(a ** b)
+
+
+Output:
+8
+
+
+Explanation: 2 × 2 × 2 = 8.
+5. Assignment Operators
+Assignment operators are used to assign values to variables or update their existing values.
+Operator	Example	Equivalent expression
+=	a = 10	Assign 10 to a
++=	a += 5	a = a + 5
+-=	a -= 5	a = a - 5
+*=	a *= 5	a = a * 5
+/=	a /= 5	a = a / 5
+%=	a %= 5	a = a % 5
+//=	a //= 5	a = a // 5
+**=	a **= 2	a = a ** 2
+&=	a &= 5	a = a & 5
+\|=	a \|= 5	a = a \| 5
+^=	a ^= 5	a = a ^ 5
+>>=	a >>= 1	a = a >> 1
+<<=	a <<= 1	a = a << 1
+Example:
+a = 10
+
+a += 5
+print(a)
+
+a *= 2
+print(a)
+
+
+Output:
+15
+30
+
+
+Explanation:
+- Initially a = 10.
+- a += 5 means 10 + 5 = 15.
+- a *= 2 means 15 × 2 = 30.
+Important: = is an assignment operator, whereas == is a comparison operator.
+6. Comparison Operators (Relational Operators)
+Comparison operators are used to compare two values. They return a Boolean result: True or False.
+
+Python has 6 comparison operators.
+Operator	Name	Meaning
+==	Equal to	Checks whether two values are equal
+!=	Not equal to	Checks whether two values are different
+>	Greater than	Checks whether left value is greater
+<	Less than	Checks whether left value is smaller
+>=	Greater than or equal to	Checks whether left value is greater or equal
+<=	Less than or equal to	Checks whether left value is smaller or equal
+6.1 Equal to (==)
+Checks whether two values are equal.
+a = 10
+b = 10
+
+print(a == b)
+
+
+Output:
+True
+
+
+6.2 Not Equal to (!=)
+Checks whether two values are different.
+a = 10
+b = 20
+
+print(a != b)
+
+
+Output:
+True
+
+
+6.3 Greater than (>)
+Checks whether the left value is greater than the right value.
+a = 20
+b = 10
+
+print(a > b)
+
+
+Output:
+True
+
+
+6.4 Less than (=)
+a = 10
+b = 10
+
+print(a >= b)
+
+
+Output:
+True
+
+
+6.6 Less than or equal to ( 15)
+
+Output:
+```text
+True
+
+
+Explanation:
+- a < 15 → True
+- b > 15 → True
+- True and True → True
+7.2 OR Operator
+Returns True if at least one condition is True.
+Condition 1	Condition 2	Result
+True	True	True
+True	False	True
+False	True	True
+False	False	False
+Example:
+a = 10
+b = 20
+
+print(a > 15 or b > 15)
+
+
+Output:
+True
+
+
+Explanation:
+- a > 15 → False
+- b > 15 → True
+- False or True → True
+7.3 NOT Operator
+Reverses the Boolean result.
+Condition	Result
+True	False
+False	True
+Example:
+a = 10
+
+print(not(a > 5))
+
+
+Output:
+False
+
+
+Explanation:
+- a > 5 → True
+- not True → False
+Important: Short-Circuit Evaluation
+Python uses short-circuit evaluation with and and or.
+
+In AND:
+If the first condition is False, Python does not evaluate the second condition.
+
+In OR:
+If the first condition is True, Python does not evaluate the second condition.
+
+Example:
+a = 10
+
+print(a > 20 and 10 / 0 > 1)
+print(a > 5 or 10 / 0 > 1)
+
+
+Output:
+False
+True
+
+
+No ZeroDivisionError occurs because the second condition is skipped in both cases.
+8. Bitwise Operators
+Bitwise operators perform operations on individual bits (binary representation) of integer values.
+
+Python has 6 main bitwise operators.
+Operator	Name	Description
+&	Bitwise AND	Performs AND on each bit
+\|	Bitwise OR	Performs OR on each bit
+^	Bitwise XOR	Returns 1 when bits are different
+~	Bitwise NOT	Inverts the bits
+<<	Left Shift	Shifts bits to the left
+>>	Right Shift	Shifts bits to the right
+Understanding Binary Numbers
+Computers represent numbers using binary digits: 0 and 1.
+
+Example:
+Decimal 5 = Binary 0101
+Decimal 3 = Binary 0011
+
+
+8.1 Bitwise AND (&)
+Returns 1 only when both bits are 1.
+a = 5
+b = 3
+
+print(a & b)
+
+
+Binary calculation:
+  0101
+& 0011
+------
+  0001
+
+
+Output:
+1
+
+
+8.2 Bitwise OR (|)
+Returns 1 if at least one bit is 1.
+a = 5
+b = 3
+
+print(a | b)
+
+
+Binary calculation:
+  0101
+| 0011
+------
+  0111
+
+
+Output:
+7
+
+
+8.3 Bitwise XOR (^)
+Returns 1 when both bits are different.
+a = 5
+b = 3
+
+print(a ^ b)
+
+
+Binary calculation:
+  0101
+^ 0011
+------
+  0110
+
+
+Output:
+6
+
+
+8.4 Bitwise NOT (~)
+Inverts the bits of a number.
+a = 5
+
+print(~a)
+
+
+Output:
+-6
+
+
+Important formula for Python integers:
+
+~x = -(x + 1)
+8.5 Left Shift (>)
+Shifts the bits towards the right by the specified number of positions.
+a = 5
+
+print(a >> 1)
+
+
+Binary calculation:
+0101 → 0010
+
+
+Output:
+2
+
+
+Important: Bitwise operators are commonly used in low-level programming, flags, permissions and performance-sensitive operations.
+9. Membership Operators
+Membership operators are used to check whether a value exists in a sequence or collection.
+
+Python has 2 membership operators.
+1. in
+2. not in
+9.1 IN Operator
+Returns True if the specified value is present in a collection.
+numbers = [10, 20, 30, 40]
+
+print(20 in numbers)
+print(50 in numbers)
+
+
+Output:
+True
+False
+
+
+9.2 NOT IN Operator
+Returns True if the specified value is not present in a collection.
+numbers = [10, 20, 30, 40]
+
+print(50 not in numbers)
+print(20 not in numbers)
+
+
+Output:
+True
+False
+
+
+Membership Operator with Strings
+name = "Python"
+
+print("P" in name)
+print("z" in name)
+
+
+Output:
+True
+False
+
+
+Membership Operator with Dictionaries
+In dictionaries, membership checks keys by default, not values.
+student = {
+    "name": "Bhanu",
+    "age": 22
+}
+
+print("name" in student)
+print("Bhanu" in student)
+
+
+Output:
+True
+False
+
+
+To check dictionary values:
+print("Bhanu" in student.values())
+
+
+Output:
+True
+
+
+10. Identity Operators
+Identity operators are used to check whether two variables refer to the same object in memory.
+
+Python has 2 identity operators.
+1. is
+2. is not
+10.1 IS Operator
+Returns True if both variables refer to the same object.
+a = [10, 20, 30]
+b = a
+
+print(a is b)
+
+
+Output:
+True
+
+
+Explanation:
+Both variables refer to the same list object.
+10.2 IS NOT Operator
+Returns True if two variables refer to different objects.
+a = [10, 20, 30]
+b = [10, 20, 30]
+
+print(a is not b)
+
+
+Output:
+True
+
+
+Explanation:
+Both lists contain the same values, but they are two different list objects.
+Difference Between == and is
+This is a very important interview question.
+
+== (Equality Operator):
+Checks whether two objects have equal values.
+
+is (Identity Operator):
+Checks whether two variables refer to the same object.
+
+Example:
+a = [10, 20, 30]
+b = [10, 20, 30]
+
+print(a == b)
+print(a is b)
+
+
+Output:
+True
+False
+
+
+Explanation:
+- a == b → True because both lists have the same values.
+- a is b → False because they are separate list objects.
+Interview point: Use is None to check whether a variable contains None.
+result = None
+
+print(result is None)
+
+
+Output:
+True
+
+
+11. Other Important Operators in Python
+Apart from the 7 main categories, Python also has some additional operators.
+11.1 Conditional Operator (Ternary Operator)
+Used to write an if-else condition in a single line.
+
+Syntax:
+value_if_true if condition else value_if_false
+
+
+Example:
+a = 10
+
+result = "Even" if a % 2 == 0 else "Odd"
+
+print(result)
+
+
+Output:
+Even
+
+
+Explanation:
+- If the condition is True, it returns "Even".
+- Otherwise, it returns "Odd".
+11.2 Walrus Operator (:=)
+The walrus operator is also called the assignment expression operator.
+
+It assigns a value to a variable as part of an expression.
+
+Example:
+if (n := 10) > 5:
+    print(n)
+
+
+Output:
+10
+
+
+Explanation:
+- n := 10 assigns 10 to n.
+- Then Python checks whether n is greater than 5.
+11.3 Unary Operators
+Unary operators operate on a single operand.
+
+Examples:
+a = 10
+
+print(+a)
+print(-a)
+print(not True)
+print(~a)
+
+
+Output:
+10
+-10
+False
+-11
+
+
+12. Operator Precedence in Python
+Operator precedence determines which operation is performed first when an expression contains multiple operators.
+
+Example:
+result = 10 + 5 * 2
+
+print(result)
+
+
+Output:
+20
+
+
+Explanation:
+
+Multiplication has higher precedence than addition.
+
+First: 5 × 2 = 10
+
+Then: 10 + 10 = 20
+Order of Operator Precedence (High to Low)
+Priority	Operator	Meaning
+1	()	Parentheses
+2	**	Exponentiation
+3	+x, -x, ~x	Unary operators
+4	*, /, //, %, @	Multiplication, division, etc.
+5	+, -	Addition, subtraction
+6	<<, >>	Bitwise shifts
+7	&	Bitwise AND
+8	^	Bitwise XOR
+9	\|	Bitwise OR
+10	Comparisons, in, is	Comparison and membership
+11	not	Logical NOT
+12	and	Logical AND
+13	or	Logical OR
+14	if ... else	Conditional expression
+15	lambda	Lambda expression
+16	:=	Assignment expression
+Important: Parentheses can be used to control the order of evaluation.
+
+Example:
+a = (10 + 5) * 2
+
+print(a)
+
+
+Output:
+30
+
+
+13. Difference Between All Seven Main Operators
+Operator category	Purpose	Example
+Arithmetic	Mathematical calculations	10 + 5
+Assignment	Assign or update values	a += 5
+Comparison	Compare two values	10 > 5
+Logical	Combine conditions	a > 5 and b < 10
+Bitwise	Perform operations on bits	5 & 3
+Membership	Check whether a value exists	10 in numbers
+Identity	Check whether objects are identical	a is b
+14. Important Interview Questions on Operators
+1. What is an operator in Python?
+2. What are operands?
+3. How many main categories of operators are available in Python?
+4. What are arithmetic operators?
+5. What is the difference between / and //?
+6. What is the difference between % and //?
+7. What is the purpose of the exponentiation operator?
+8. What is the difference between = and ==?
+9. What are assignment operators?
+10. What are comparison operators?
+11. What is the difference between == and is?
+12. What are logical operators?
+13. What is the difference between and and or?
+14. What is short-circuit evaluation?
+15. What are bitwise operators?
+16. What is the difference between bitwise AND and logical AND?
+17. What are membership operators?
+18. What is the difference between in and not in?
+19. What are identity operators?
+20. What is operator precedence?
+21. What is the ternary operator?
+22. What is the walrus operator?
+23. What are unary operators?
+15. Quick Revision – All Operators
+Category	Operators
+Arithmetic	+ - * / % // **
+Assignment	= += -= *= /= %= //= **= &= \|= ^= >>= <<=
+Comparison	== != > < >= <=
+Logical	and or not
+Bitwise	& \| ^ ~ << >>
+Membership	in, not in
+Identity	is, is not
+Conditional	if else
+Assignment expression	:=
+Remember these important differences:
+- / → Normal division.
+- // → Floor division.
+- % → Remainder.
+- ** → Power.
+- = → Assignment.
+- == → Value comparison.
+- is → Object identity.
+- in → Membership checking.
+- and → Both conditions must be true.
+- or → At least one condition must be true.
+- not → Reverses the Boolean result.
+**Example:**
+```python
+x = 10
+
+print(type(x))
+print(id(x))
+```
