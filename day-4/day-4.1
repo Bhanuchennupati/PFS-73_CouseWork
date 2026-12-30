@@ -1,0 +1,100 @@
+Python 3.10.5 (tags/v3.10.5:f377153, Jun  6 2022, 16:14:13) [MSC v.1929 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+#int float str list tuple set dict bool
+# user intput
+name=input()
+xyz
+name
+'xyz'
+name=input("Enter the name:")
+Enter the name:xyz
+name
+'xyz'
+marks=input("Enter the marks:")
+Enter the marks:50
+marks
+'50'
+int(marks)
+50
+mark=int(input("enter the marks:")
+    )
+enter the marks:98
+mark
+98
+type(mark)
+<class 'int'>
+
+
+3
+# float
+price=int(input("enter the price:"))
+enter the price:23.0
+Traceback (most recent call last):
+  File "<pyshell#16>", line 1, in <module>
+    price=int(input("enter the price:"))
+ValueError: invalid literal for int() with base 10: '23.0'
+prices=float(input("enter the prices:"))
+enter the prices:23.4
+prices
+23.4
+type(prices)
+<class 'float'>
+# list
+names=input()
+a b c d e
+names
+'a b c d e'
+names=input().split(' ')
+a bc de fg
+names
+['a', 'bc', 'de', 'fg']
+names=input().split()
+fdghj fghj j er wer
+names
+['fdghj', 'fghj', 'j', 'er', 'wer']
+marks=input().split()
+1 3 4 5 7
+marks
+['1', '3', '4', '5', '7']
+map(int,input().split())
+5 6 7 8 9
+<map object at 0x00000179A6211840>
+marks=list(map(int,input().split()))
+1 32 4 523 4 5
+marks
+[1, 32, 4, 523, 4, 5]
+prices=list(map(float,input().split()))
+99.23 43 23.3 233.12 34 234
+prices
+[99.23, 43.0, 23.3, 233.12, 34.0, 234.0]
+#tuple
+pricea=tuple(map(int,input().split()))
+1 2 3 4
+pricea
+(1, 2, 3, 4)
+#tuple of float
+ave=tuple(map(float,input().split()))
+23.2 23 45.3 28
+ave
+(23.2, 23.0, 45.3, 28.0)
+#set
+#set of int
+aer=set(map(int,input.split()))
+Traceback (most recent call last):
+  File "<pyshell#42>", line 1, in <module>
+    aer=set(map(int,input.split()))
+AttributeError: 'builtin_function_or_method' object has no attribute 'split'
+aer=set(map(int,input().split()))
+ 1 2 4 5 6
+aer
+{1, 2, 4, 5, 6}
+#set of string
+aew=set(input().split())
+erwer erwe 
+aew
+{'erwer', 'erwe'}
+#set of float
+aeq=set(map(float,input().split()))
+23.1 34.5 2342 86.1
+aeq
+{86.1, 34.5, 2342.0, 23.1}
